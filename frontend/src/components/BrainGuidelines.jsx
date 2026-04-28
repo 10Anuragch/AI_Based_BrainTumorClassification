@@ -50,7 +50,7 @@ export default function BrainGuidelines() {
             <Camera /> Scanner Settings
           </h3>
           <ul className="text-gray-700 space-y-2">
-            <li><b>Format:</b> DICOM preferred.</li>
+            <li><b>Format:</b> png or jpg preferred.</li>
             <li><b>Slices:</b> Axial recommended.</li>
             <li><b>Contrast:</b> Mention if enhanced.</li>
             <li><b>No HDR/filters:</b> Use raw scans.</li>
@@ -64,7 +64,6 @@ export default function BrainGuidelines() {
           </h3>
           <ul className="text-gray-700 space-y-2">
             <li>Prefer mid-brain slices.</li>
-            <li>Upload multiple slices separately.</li>
             <li>Keep orientation consistent.</li>
             <li>Clean scanner screen if photographing.</li>
           </ul>

@@ -2,14 +2,14 @@ import React from "react";
 
 const Navbar = () => {
   return (
-    <nav className="bg-indigo-600 text-white p-4 shadow-lg">
-      <div className="container mx-auto flex justify-between items-center">
-        <h2 className="text-4xl font-semibold">MultiModal Brain Tumor Classifier</h2>
-        {/* <ul className="flex space-x-6">
-          <li className="hover:text-indigo-200 cursor-pointer">Home</li>
-          <li className="hover:text-indigo-200 cursor-pointer">How It Works</li>
-          <li className="hover:text-indigo-200 cursor-pointer">Model Info</li>
-        </ul> */}
+    <nav className="w-full bg-indigo-600 text-white shadow-lg">
+      <div className="w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-3">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-2 sm:gap-0">
+          <h2 className="font-semibold text-center sm:text-left text-[clamp(1.5rem,2.5vw,2.5rem)] leading-tight">
+            MultiModal Brain Tumor Classifier
+          </h2>
+        </div>
+
       </div>
     </nav>
   );

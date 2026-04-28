@@ -23,9 +23,18 @@ const Footer = () => {
 
       case "model":
         return (
-          <p className="max-w-2xl mx-auto text-gray-600 text-sm">
-            dummy text
-          </p>
+        
+          <ul className="text-sm text-gray-600 max-w-xl mx-auto list-disc text-left space-y-1">
+  <li>Multimodal CNN with attention mechanism (SE Blocks) for improved tumor detection</li>
+  <li>Uses both MRI (soft tissue) and CT (structural) images</li>
+  <li>Images are resized to 224×224 and normalized (0–1)</li>
+  <li>Pixel-level fusion applied: 0.7 × MRI + 0.3 × CT</li>
+  <li>CNN extracts important features and focuses on tumor regions</li>
+  <li>Performs binary classification: Tumor / Healthy</li>
+  <li>Generates a confidence score based on prediction probability</li>
+  <li>Integrated system: React (frontend) + Flask (backend) + TensorFlow (model)</li>
+</ul>
+         
         );
 
       default:
